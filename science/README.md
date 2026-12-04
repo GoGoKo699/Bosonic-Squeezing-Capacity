@@ -11,5 +11,6 @@ One oscillator can preserve an increasing amount of quantum information through 
 | What happens when coherent information is optimized over Gaussian physical input states? | [Gaussian-input benchmark](05-gaussian-inputs.md) |
 | What was already known, and what does the capacity theorem add? | [Related work](06-related-work.md) |
 | How should the result be interpreted physically? | [Energy, noise, and coding](07-interpretation.md) |
+| Where does the identity-channel regime end as the squeezing width decreases? | [Joint energy and noise crossover](08-weak-noise-crossover.md) |
 
-Read the model first, then achievability and the converse. The protected-qubit and Gaussian-input accounts explain why retaining some quantum information and increasing its rate are different questions. The [references](../references/README.md) identify the coding, entropy, and representation-theoretic ingredients.
+Read the model first, then achievability and the converse. The crossover account adapts both proofs to the joint regime and matches the Gaussian physical-input benchmark there. The [references](../references/README.md) identify the coding, entropy, and representation-theoretic ingredients.

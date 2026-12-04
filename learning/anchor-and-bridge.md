@@ -24,6 +24,8 @@ Q_\sigma(E)=\log_2\!\ln E+O_\sigma(1),
 
 Thus the capacity is unbounded, but its increase with the physical photon budget is exceptionally slow.
 
+The joint question changes the generator bandwidth as noise decreases. In the [weak-noise crossover](../science/08-weak-noise-crossover.md), an offset log-position interval balances the charged quadratures and gives an energy bound linear in its bandwidth. The environment resolves bins of width $`1/\sigma`$, and the Mehler trace is integrated over the corresponding Fourier bandwidth. These changes give matching bounds through $`E\sigma\asymp1`$.
+
 ## A source-to-project map
 
 Use the following chapters as conceptual starting points. Each linked project account supplies the model-specific argument.
@@ -56,6 +58,7 @@ The table fixes the project's conventions. The same letters can have other uses 
 | $`L,d`$ | Log-box length and number of radial sine modes. Including both signs gives dimension $`2d`$. |
 | $`K`$ in achievability | A positive bound on $`\langle G^2\rangle^{1/2}`$ for the chosen subspace. It is not a hard spectral cutoff. |
 | $`K`$ in the converse | The integer spectral-bin label $`\lfloor G\rfloor`$. This is a separate local use of the letter. |
+| $`w,J`$ in the crossover | The environment's bin width $`w=1/\sigma`$ and the label $`J=\lfloor G/w\rfloor`$. |
 | $`g_2(u)`$ | Thermal oscillator entropy in bits; it is not a spectral value of $`G`$. |
 | $`m`$ or $`n`$ as a block index | Number of channel uses. Distinguish this integer from the photon operator $`\hat n`$. |
 | $`I_{\rm c}`$ | Coherent information $`S(B)-S(E_{\rm env})`$ for a pure Stinespring environment. |
@@ -94,12 +97,14 @@ B_\sigma=1+\frac12\log_2\!\left(1+\frac{\pi^2}{8\sigma^2}\right).
 
 This bound stays finite as input energy increases, while the explicit non-Gaussian family has unbounded coherent information. The restriction concerns the joint physical input state in that optimization; collective decoding remains unrestricted. It is not a classification of Gaussian hardware.
 
+For the [joint comparison](../science/08-weak-noise-crossover.md#gaussian-physical-inputs-and-charged-resources), compare this bound with the entropy bound $`g_2(E)`$. A thermal Gaussian input of mean photon number $`\min\{E,1/\sigma\}`$ matches the smaller order while giving the environment a bounded mean photon number.
+
 The [30 project milestones](milestones.md) develop this connected route. Their statements are project-specific; the anchor provides the common mathematical vocabulary.
 
 ## Scope of the conclusion
 
-The limiting order matters: hold a positive $`\sigma`$ fixed and then increase $`E`$. The result does not provide a uniform expansion through the zero-noise limit. It gives the leading capacity law and explicit bounds rather than the exact finite-energy optimum.
+The fixed-width expansion holds a positive $`\sigma`$ fixed before increasing $`E`$. The [joint estimate](../science/08-weak-noise-crossover.md) gives a uniform additive error even when the noise tends to zero with $`E`$, for $`E\ge2`$ and $`0\lt\sigma\le1`$.
 
-The channel is lossless in the sense that no attenuator or lost output port is added. Its stochastic drive can supply oscillator energy: $`E_{\rm out}+\tfrac12=e^{2\sigma^2}(E_{\rm in}+\tfrac12)`$. Counting that mean injection preserves the leading law at fixed noise strength, but preparation work, recovery work, and circuit complexity are separate resources.
+The channel retains the full oscillator output. Its stochastic drive can supply oscillator energy according to $`E_{\rm out}+\tfrac12=e^{2\sigma^2}(E_{\rm in}+\tfrac12)`$. Counting that mean injection preserves the leading law at fixed noise strength and the joint estimate within an absolute additive constant above a fixed total budget. Preparation work, recovery work and circuit complexity are separate resources.
 
 The exact sign/parity qubit, the arbitrary-code converse, and the Gaussian-input benchmark address different questions. Together they show what survives, how much rate can grow, and why physical Gaussian inputs cannot produce that growth in coherent information. They establish neither an efficient device implementation nor robustness to loss, uncertain squeezing axes, or additional noncommuting noise. The [interpretation](../science/07-interpretation.md) and [related-work account](../science/06-related-work.md) keep these boundaries and inherited ingredients explicit.

@@ -12,7 +12,7 @@ from numpy.polynomial.legendre import leggauss
 from scipy.integrate import quad
 
 
-def check_box(length, bandwidth):
+def check_box(length, bandwidth, center=0.0):
     dimension = math.floor(bandwidth * length / math.pi)
     z, weights = leggauss(800)
     y = z * length / 2
@@ -27,11 +27,13 @@ def check_box(length, bandwidth):
     gram_error = float(np.max(np.abs(gram - np.eye(dimension))))
     derivative_error = float(np.max(np.abs(derivative_gram - expected_derivative)))
     form_derivative = derivative - basis / 2
-    q_form = (basis * (weights * np.exp(2 * y))) @ basis.T
-    p_form = (form_derivative * (weights * np.exp(-2 * y))) @ form_derivative.T
+    q_form = (basis * (weights * np.exp(2 * (y + center)))) @ basis.T
+    p_form = (form_derivative * (weights * np.exp(-2 * (y + center)))) @ form_derivative.T
     energy_form = (q_form + p_form) / 2
     maximum_h = float(np.linalg.eigvalsh(energy_form)[-1])
-    safe_h = math.exp(length) * (1 + (bandwidth + 0.5) ** 2) / 2
+    safe_h = math.exp(length) * (
+        math.exp(2 * center) + math.exp(-2 * center) * (bandwidth + 0.5) ** 2
+    ) / 2
     assert gram_error < 2e-11
     assert derivative_error < 2e-10
     assert maximum_h <= safe_h * (1 + 2e-12)

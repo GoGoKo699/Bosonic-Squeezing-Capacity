@@ -214,8 +214,8 @@ Phase I contains twelve background milestones. Phase II contains eighteen narrat
 - **Central question:** Why is the harmonic heat-trace mass of a fixed generator bin only logarithmic in inverse temperature?
 - **Understanding target:** Insert the squeeze action into the Mehler-kernel trace, recover the harmonic partition function at zero argument, and use Fourier inversion plus the explicit integral majorant to bound every unit-width bin.
 - **Dependencies / story role:** Uses M01, M10–M11 and M22; supplies the problem-specific estimate that strengthens a logarithmic-energy converse to a double-logarithmic one.
-- **Conceptual connection:** The full partition function counts too much; the relevant quantity is its mass within the noise-resolved spectral region.
-- **Source pointers:** [Harmonic heat trace](../science/03-converse.md#the-harmonic-heat-trace-in-the-dilation-spectrum); [finite heat-trace checks](../verification/heat_trace.py); [anchor bridge](anchor-and-bridge.md).
+- **Conceptual connection:** The full partition function counts too much; the relevant quantity is its mass within the noise-resolved spectral region. A squared-sinc majorant for a bin of width $`w`$ restricts that calculation to Fourier frequencies $`|t|\le2/w`$.
+- **Source pointers:** [Harmonic heat trace](../science/03-converse.md#the-harmonic-heat-trace-in-the-dilation-spectrum); [variable-width bins](../science/08-weak-noise-crossover.md#converse-from-bins-at-the-environmental-resolution); [finite heat-trace checks](../verification/heat_trace.py); [anchor bridge](anchor-and-bridge.md).
 
 ### M24 — Match the unrestricted upper and lower laws
 
@@ -251,7 +251,7 @@ Phase I contains twelve background milestones. Phase II contains eighteen narrat
 - **Understanding target:** Account for at most one sign qubit per mode, apply the radial variance bound, and use degradability/data processing to extend the energy-independent bound to arbitrary correlated multimode Gaussian input states.
 - **Dependencies / story role:** Uses M24–M26; proves that the non-Gaussian lower construction eventually exceeds the entire Gaussian-input coherent-information benchmark.
 - **Conceptual connection:** A restriction on physical input-state Gaussianity is not an impossibility theorem for every circuit containing Gaussian components, mixtures or non-Gaussian logical data.
-- **Source pointers:** [Applying the Gaussian bound](../science/05-gaussian-inputs.md#applying-the-bound-to-physical-gaussian-states); [meaning of the comparison](../science/07-interpretation.md#what-the-gaussian-input-comparison-means); [anchor bridge](anchor-and-bridge.md).
+- **Source pointers:** [Applying the Gaussian bound](../science/05-gaussian-inputs.md#applying-the-bound-to-physical-gaussian-states); [matching thermal-input bound](../science/08-weak-noise-crossover.md#gaussian-physical-inputs-and-charged-resources); [anchor bridge](anchor-and-bridge.md).
 
 ### M28 — Translate rate into charged physical resources
 
@@ -274,8 +274,8 @@ Phase I contains twelve background milestones. Phase II contains eighteen narrat
 ### M30 — Synthesize the complete capacity story
 
 - **ID / phase:** M30 · Phase II.
-- **Central question:** How do the code, environment, converse and Gaussian comparison explain one consistent physical frontier?
-- **Understanding target:** Connect log-position energy geometry to growing finite-energy subspaces, fixed environmental resolution, the all-code heat-trace upper bound and bounded Gaussian-input coherent information; retain the fixed-positive-noise limit and the exact model restrictions in the final conclusion.
-- **Dependencies / story role:** Final synthesis of M13–M29, using the framework assembled in M12; expresses the full result without replacing scope-qualified rates by hardware or robustness claims.
-- **Conceptual connection:** The inherited exact qubit, unbounded double-logarithmic capacity and failure of Gaussian input states to attain that growing rate answer three compatible questions about the same channel.
-- **Source pointers:** [Scientific route](../science/README.md); [principal theorem and model](../science/01-model.md); [achievability](../science/02-achievability.md); [converse](../science/03-converse.md); [Gaussian inputs](../science/05-gaussian-inputs.md); [interpretation](../science/07-interpretation.md); [anchor bridge](anchor-and-bridge.md).
+- **Central question:** How does the capacity change when the photon budget grows while the squeezing width shrinks?
+- **Understanding target:** Shift the log-position interval to balance both quadratures, bound the heat-trace mass in a bin of width $`1/\sigma`$, and use the thermal input to identify the Gaussian benchmark on both sides of $`E\sigma=1`$.
+- **Dependencies / story role:** Combines M18–M24 and M27–M29 into a capacity estimate uniform in both resources. Recover the fixed-width limit while keeping the known axis and the unconditional mean photon budget.
+- **Conceptual connection:** Once $`E\sigma`$ is large, added photons increase the number of noise-resolved log-position modes without increasing the Gaussian log-radius variance. This is the regime in which the Gaussian physical-input gap can grow.
+- **Source pointers:** [Joint crossover](../science/08-weak-noise-crossover.md); [fixed-width result and model](../science/01-model.md); [interpretation](../science/07-interpretation.md); [anchor bridge](anchor-and-bridge.md).

@@ -28,6 +28,8 @@ I_c\!\left(\rho_G^{(n)},\mathcal N_\sigma^{\otimes n}\right)
 
 The bound is uniform in the photon budget. In contrast, the non-Gaussian finite log-position subspaces used in the lower construction have coherent information $`\log_2\ln E-O_\sigma(1)`$. Thus their advantage over the entire correlated-Gaussian-input coherent-information optimization grows without bound as $`E\to\infty`$. This comparison is a statement about communication rates, rather than preparation time, decoder complexity or finite-energy crossover performance.
 
+For $`E\ge2`$ and $`0\lt\sigma\le1`$, the [joint comparison](08-weak-noise-crossover.md#gaussian-physical-inputs-and-charged-resources) combines this bound with the input-entropy bound and a thermal input that attains their common order. The resulting Gaussian physical-input benchmark is $`\log_2\min\{E,\sigma^{-1}\}+O(1)`$ with an absolute additive constant.
+
 ## The log-radius variance of a normal variable
 
 The classical estimate behind the result is sharp:
