@@ -1,6 +1,6 @@
 # Bosonic Squeezing Capacity
 
-The central task is ordinary unassisted quantum communication through iid, unobserved, known-axis Gaussian random squeezing, with an unconditional average input-photon constraint. For every fixed positive noise width, matching bounds establish Q_sigma(E)=log_2 ln E+O_sigma(1).
+The central task is ordinary unassisted quantum communication through iid, unobserved, known-axis Gaussian random squeezing, with an unconditional average input-photon constraint. For every fixed positive noise width, matching bounds establish Q_sigma(E)=log_2 ln E+O_sigma(1). Uniformly for E>=2 and 0<sigma<=1, the joint law is Q_sigma(E)=log_2[min(E,1/sigma)(1+max(0,ln(E sigma)))]+O(1).
 
 ## Authoritative routes
 
@@ -12,6 +12,7 @@ The central task is ordinary unassisted quantum communication through iid, unobs
 - Bounded coherent information for arbitrary multimode Gaussian physical inputs: science/05-gaussian-inputs.md.
 - Exact closest-work distinctions and inherited ingredients: science/06-related-work.md.
 - Physical interpretation and scope: science/07-interpretation.md.
+- Joint energy and noise law, offset log-position code, variable-width bins, and matched Gaussian benchmark: science/08-weak-noise-crossover.md.
 - Primary bibliography and pinned public comparison accounts: references/README.md.
 - Numerical and structural checks: verification/README.md and verification/REPORT.md.
 - Selected Holevo 2019 anchor, notation and source-to-project bridge: learning/anchor-and-bridge.md.
@@ -19,7 +20,7 @@ The central task is ordinary unassisted quantum communication through iid, unobs
 
 ## Distinctions to preserve
 
-- The limit fixes sigma>0 before E tends to infinity. The zero-noise identity limit has a different rate.
+- The joint result bridges the log_2 E identity-channel scale and the double-logarithmic fixed-width law near E sigma=1. The exact fixed known squeezing axis is common to both.
 - The budget is mean input photon number across the full block, not a photon cutoff or a uniform per-mode maximum.
 - The converse allows arbitrary encoders, input correlations, and collective decoding. It does not rely on Gaussian optimality.
 - Squeezing is translation only after a non-Gaussian logarithmic-coordinate transformation; the physical photon Hamiltonian then has exponential weights.

@@ -9,6 +9,8 @@ Q_\sigma(E)=\log_2\!\ln E+O_\sigma(1),
 
 The photon budget needed for rate $`R`$ consequently grows as $`\exp(\Theta_\sigma(2^R))`$ at large $`R`$. This is an asymptotic resource relation. The constants are not an experimental crossover prediction, and the finite-energy bounds are not an exact capacity formula.
 
+When the noise width can decrease as energy grows, the [joint estimate](08-weak-noise-crossover.md) uses the product $`E\sigma`$. A product at most one keeps the capacity within a constant of $`\log_2 E`$. Above one, the capacity grows as $`\log_2(1/\sigma)+\log_2[1+\ln(E\sigma)]`$ up to a constant independent of both parameters.
+
 ## A scale coordinate changes the energy geometry
 
 In ordinary position, squeezing multiplies the coordinate by a random factor. In logarithmic position it is additive translation. The coordinate reduction is inherited from earlier work; the capacity question also requires transforming the physical photon Hamiltonian.
@@ -26,6 +28,8 @@ This qubit explains why strong squeezing noise need not destroy all quantum info
 ## What the Gaussian-input comparison means
 
 The [Gaussian-input result](05-gaussian-inputs.md) bounds coherent information per use uniformly in energy when the joint physical input state is Gaussian, including correlated Gaussian states across uses. The unrestricted lower construction uses non-Gaussian states and eventually exceeds this bounded benchmark.
+
+Across the joint regime the [sharp benchmark](08-weak-noise-crossover.md#gaussian-physical-inputs-and-charged-resources) grows as $`\log_2\min\{E,1/\sigma\}`$ within a constant. The separation grows without bound along joint limits for which $`E\sigma`$ tends to infinity.
 
 The restriction is on physical input states used in the coherent-information optimization. It is not a statement that every apparatus built from Gaussian components, every code described using Gaussian operations, or every non-Gaussian logical input processed by such operations satisfies the same restriction. No hardware-optimality conclusion is inferred.
 

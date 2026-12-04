@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "scope": "Finite energy, heat-trace, thermal-moment and bound checks.",
+  "offset_boxes": [
+    {
+      "mean_photon_budget": 20,
+      "sigma": 0.4,
+      "log_position_center": 0.5493061443340549,
+      "L": 1.9218125974762528,
+      "K": 2.5,
+      "dimension_per_sign": 1,
+      "gram_error": 2.220446049250313e-15,
+      "generator_form_error": 5.329070518200751e-15,
+      "maximum_H_on_half_line_subspace": 2.7266021953793027,
+      "safe_H_bound": 20.5
+    },
+    {
+      "mean_photon_budget": 50,
+      "sigma": 0.08,
+      "log_position_center": 1.2824746787307684,
+      "L": 1.3570239788197773,
+      "K": 12.5,
+      "dimension_per_sign": 5,
+      "gram_error": 7.549516567451064e-15,
+      "generator_form_error": 9.947598300641403e-13,
+      "maximum_H_on_half_line_subspace": 18.47284220584198,
+      "safe_H_bound": 50.49999999999999
+    },
+    {
+      "mean_photon_budget": 300,
+      "sigma": 0.12,
+      "log_position_center": 1.0892662221620335,
+      "L": 3.5269153096511956,
+      "K": 8.333333333333334,
+      "dimension_per_sign": 9,
+      "gram_error": 1.1546319456101628e-14,
+      "generator_form_error": 6.252790169317124e-13,
+      "maximum_H_on_half_line_subspace": 84.56388215512658,
+      "safe_H_bound": 300.50000000000006
+    },
+    {
+      "mean_photon_budget": 1000,
+      "sigma": 1,
+      "log_position_center": 0.2027325540540822,
+      "L": 6.502790045915623,
+      "K": 1.0,
+      "dimension_per_sign": 2,
+      "gram_error": 3.9968028886505635e-15,
+      "generator_form_error": 2.9976021664879227e-15,
+      "maximum_H_on_half_line_subspace": 36.76693493992099,
+      "safe_H_bound": 1000.4999999999997
+    },
+    {
+      "mean_photon_budget": 230,
+      "sigma": 0.008,
+      "log_position_center": 2.0302215052732095,
+      "L": 1.3798078518902839,
+      "K": 57.5,
+      "dimension_per_sign": 25,
+      "gram_error": 1.1546319456101628e-14,
+      "generator_form_error": 3.446255086858585e-11,
+      "maximum_H_on_half_line_subspace": 108.38751346992333,
+      "safe_H_bound": 230.5
+    },
+    {
+      "mean_photon_budget": 2000,
+      "sigma": 0.12,
+      "log_position_center": 1.0892662221620335,
+      "L": 5.422619983973223,
+      "K": 8.333333333333334,
+      "dimension_per_sign": 14,
+      "gram_error": 1.1546319456101628e-14,
+      "generator_form_error": 7.135250506759561e-13,
+      "maximum_H_on_half_line_subspace": 557.6234521784178,
+      "safe_H_bound": 2000.5000000000002
+    }
+  ],
+  "heat_bins": [
+    {
+      "beta": 0.3,
+      "width": 1,
+      "bin_index": 0,
+      "fourier_bin_mass": 0.7225254224676719,
+      "estimated_quadrature_error": 1.88149077536573e-10,
+      "sinc_majorant_integral": 1.8394140336842855,
+      "analytic_upper": 2.823426484716153
+    },
+    {
+      "beta": 0.01,
+      "width": 3,
+      "bin_index": 0,
+      "fourier_bin_mass": 4.409988649974818,
+      "estimated_quadrature_error": 1.0695564354075404e-08,
+      "sinc_majorant_integral": 12.740972179297717,
+      "analytic_upper": 15.965628823529242
+    },
+    {
+      "beta": 0.01,
+      "width": 8,
+      "bin_index": 1,
+      "fourier_bin_mass": 5.774298128138429,
+      "estimated_quadrature_error": 2.7495596444909972e-08,
+      "sinc_majorant_integral": 25.67904077350791,
+      "analytic_upper": 34.043440422557445
+    },
+    {
+      "beta": 0.0001,
+      "width": 20,
+      "bin_index": 0,
+      "fourier_bin_mass": 46.66701754777047,
+      "estimated_quadrature_error": 1.35280612165797e-07,
+      "sinc_majorant_integral": 143.6124836959059,
+      "analytic_upper": 165.34567840059114
+    },
+    {
+      "beta": 0.005,
+      "width": 32,
+      "bin_index": 2,
+      "fourier_bin_mass": 11.42483486871697,
+      "estimated_quadrature_error": 1.9801539948111794e-10,
+      "sinc_majorant_integral": 79.9566440989679,
+      "analytic_upper": 112.09008144524437
+    },
+    {
+      "beta": 0.001,
+      "width": 64,
+      "bin_index": -1,
+      "fourier_bin_mass": 78.76211283754125,
+      "estimated_quadrature_error": 3.453699123433859e-08,
+      "sinc_majorant_integral": 220.45119865345575,
+      "analytic_upper": 287.87074714770495
+    }
+  ],
+  "thermal_moments": [
+    {
+      "thermal_mean_photons": 1,
+      "generator_second_moment": 2.5
+    },
+    {
+      "thermal_mean_photons": 2,
+      "generator_second_moment": 6.499999999999999
+    },
+    {
+      "thermal_mean_photons": 4,
+      "generator_second_moment": 20.499999999999996
+    },
+    {
+      "thermal_mean_photons": 20,
+      "generator_second_moment": 420.4999999999999
+    },
+    {
+      "thermal_mean_photons": 100,
+      "generator_second_moment": 10100.499999999995
+    }
+  ],
+  "finite_rate_envelopes": {
+    "parameter_pairs": 1848,
+    "energy_range": [
+      2.0,
+      1000000000.0
+    ],
+    "sigma_range": [
+      1e-10,
+      1.0
+    ],
+    "max_upper_minus_crossover": 4.852109104931634,
+    "max_crossover_minus_lower": 3.4919706144141838,
+    "max_gaussian_upper_minus_log_scale": 1.7548875021634687,
+    "max_log_scale_minus_gaussian_lower": 0.7967660674124539
+  }
+}

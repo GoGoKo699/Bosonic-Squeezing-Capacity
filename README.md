@@ -10,6 +10,16 @@ Q_\sigma(E)=\log_2\!\ln E+O_\sigma(1),
 \qquad E\to\infty.}
 ```
 
+The [joint energy and noise law](science/08-weak-noise-crossover.md) holds with a universal additive constant for $`E\ge2`$ and $`0\lt\sigma\le1`$:
+
+```math
+Q_\sigma(E)=
+\log_2\!\left[\min\{E,\sigma^{-1}\}
+             \bigl(1+\max\{0,\ln(E\sigma)\}\bigr)\right]+O(1).
+```
+
+The crossover occurs at $`E\sigma\asymp1`$. Below it, the capacity tracks the identity-channel rate within a constant. Above it, increasing energy expands the available code dimension logarithmically at the scale set by the squeezing width.
+
 The input constraint is an unconditional mean photon budget across the complete coding block. The upper bound covers arbitrary encoders, nonuniform energy allocation, unbounded photon-number tails, and collective decoding. A finite-energy non-Gaussian input construction attains the same leading coefficient.
 
 ## What the result establishes
@@ -17,9 +27,10 @@ The input constraint is an unconditional mean photon budget across the complete 
 | Result | Consequence |
 | --- | --- |
 | [Matching capacity bounds](science/01-model.md#principal-result) | A fixed-strength squeezing channel has an unbounded double-logarithmic energy-capacity regime. |
+| [Weak-noise crossover](science/08-weak-noise-crossover.md) | An offset log-position code and a converse at the environmental resolution match throughout the transition. |
 | [Finite-energy log-position subspaces](science/02-achievability.md) | Increasing the number of orthogonal input modes keeps environmental entropy bounded while growing the achievable rate. |
 | [Arbitrary-block converse](science/03-converse.md) | High-frequency encodings and correlations between uses cannot improve the leading growth law. |
-| [Bounded Gaussian-input coherent information](science/05-gaussian-inputs.md) | Even correlated Gaussian physical inputs have a bounded benchmark at fixed noise strength; non-Gaussian input families eventually exceed it. |
+| [Gaussian physical-input benchmark](science/08-weak-noise-crossover.md#gaussian-physical-inputs-and-charged-resources) | Its joint scale is $`\log_2\min\{E,\sigma^{-1}\}`$ up to a constant, including correlated Gaussian block inputs. |
 | [Inherited protected qubit](science/04-protected-qubit.md) | A quadrature-sign/parity subsystem preserves one logical qubit exactly with one mean input photon in the ideal model. |
 
 The protected subsystem, random-squeezing model, and logarithmic-coordinate reduction have prior sources. The new account supplies the matched harmonic-energy capacity law and its Gaussian-input comparison; [related work](science/06-related-work.md) separates these contributions and dependencies.
@@ -40,7 +51,7 @@ The selected foundation is Holevo’s *Quantum Systems, Channels, Information*, 
 
 ## Scope
 
-The squeezing axis and Gaussian law are known, each use has a fresh unobserved draw, and no correction occurs inside a channel use. The channel includes no photon loss or additional phase or displacement noise. The high-energy limit keeps $`\sigma>0`$ fixed.
+The squeezing axis and Gaussian law are known, each use has a fresh unobserved draw, and encoding and decoding occur outside each use. The model isolates fixed-axis squeezing, with no loss, angle drift or additional phase or displacement noise. The fixed-width law applies to every $`\sigma>0`$, and the joint law controls the limit toward zero noise.
 
 The fluctuating drive increases mean harmonic energy by the factor $`e^{2\sigma^2}`$. Counting this supplied energy preserves the leading law at fixed variance. Preparation complexity, recovery work, finite-block errors, and robustness to other noise are separate questions.
 

@@ -91,7 +91,7 @@ Equivalently, finite constants depending on $`\sigma`$ bound the difference betw
 
 The [achievability proof](02-achievability.md) supplies a finite-energy lower bound. The [converse](03-converse.md) supplies a finite-energy upper bound uniform in blocklength and input correlations. They establish the same leading coefficient, rather than only an upper estimate on a chosen family of encodings.
 
-The limit keeps $`\sigma`$ fixed before increasing $`E`$. At $`\sigma=0`$ the channel is the identity and its capacity is $`g_2(E)`$. The displayed expansion is not uniform as $`\sigma\to0`$ or $`\sigma\to\infty`$.
+This expansion keeps $`\sigma`$ fixed before increasing $`E`$. At $`\sigma=0`$ the channel is the identity and its capacity is $`g_2(E)`$. The [joint crossover formula](08-weak-noise-crossover.md) describes the transition uniformly for $`0\lt\sigma\le1`$ and $`E\ge2`$.
 
 ## Logarithmic position and the environment
 
