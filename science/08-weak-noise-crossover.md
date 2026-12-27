@@ -30,6 +30,8 @@ Q_\sigma(E)
 
 The coding limit is taken for each channel and energy budget. The error bound then applies uniformly to these capacities. For fixed $`0\lt\sigma\le1`$, this recovers the double-logarithmic law. The [original fixed-width theorem](01-model.md#principal-result) applies also to every larger fixed noise width.
 
+When $`E\sigma\to\infty`$, the [noise entropy theorem](09-noise-entropy.md) identifies the Gaussian remainder in this joint formula as $`1-\tfrac12\log_2(2\pi e)+o(1)`$. It also compares different draw distributions at equal variance.
+
 ## Lower bound from an offset log-position interval
 
 The [log-position modes](02-achievability.md) work on an interval of arbitrary center. Choose a generator bandwidth $`K\gt0`$, a length $`L\gt0`$, and center $`y_0=\tfrac12\ln(K+\tfrac12)`$. Put the first $`d=\lfloor KL/\pi\rfloor`$ Dirichlet sine modes on that interval, and use both coherent sign sectors. For every log-position wavefunction $`g`$ in the mode span, $`\Vert g'\Vert_2\le K\Vert g\Vert_2`$, and

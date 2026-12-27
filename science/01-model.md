@@ -4,6 +4,8 @@ A fluctuating parametric drive can squeeze an oscillator by an unknown amount ev
 
 The channel and its logarithmic-coordinate description have precedents in [noise-decoupling work](../references/README.md#sakuldee-tonekaboni). Here the task is communication through independent uses of the completed noisy channel. Encoding takes place before each use and decoding afterward; the noise interval cannot be interrupted.
 
+The Gaussian channel below fixes conventions for the finite-energy results. The [entropy law](09-noise-entropy.md) replaces its Gaussian distribution by the law of $`\sigma Z`$ with $`0\lt\sigma\le\sigma_0`$ and $`\mathbb E e^{2\sigma_0|Z|}\lt\infty`$. It gives the exact asymptotic offset when $`E\sigma\to\infty`$ under the same operational constraint.
+
 ## Channel and conventions
 
 The oscillator Hilbert space is $`L^2(\mathbb R,dx)`$. The canonical observables satisfy $`[Q,P]=iI`$, and its reference energy and photon number are
@@ -46,7 +48,7 @@ Although every $`U_r`$ is a Gaussian unitary, their mixture is generally a non-G
 
 These moments violate the Gaussian relation $`\langle Q^4\rangle=3\langle Q^2\rangle^2`$ when $`\sigma>0`$. Canonical classifications of Gaussian channels therefore do not apply directly to this physical channel.
 
-All quantum and discrete classical entropies use base-two logarithms. The notation $`\ln`$ denotes the natural logarithm. Write
+Entropies use base-two logarithms unless the proof explicitly switches to nats. The notation $`\ln`$ denotes the natural logarithm. Write
 
 ```math
 g_2(u)=(u+1)\log_2(u+1)-u\log_2u,

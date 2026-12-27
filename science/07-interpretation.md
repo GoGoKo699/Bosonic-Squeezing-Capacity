@@ -1,15 +1,20 @@
 # Energy, noise, and coding
 
-Fixed-strength random squeezing does not impose a finite quantum-capacity ceiling. Nevertheless, the additional coherent rate obtained by increasing oscillator energy is small:
+For a fixed squeeze distribution $`R`$ with finite differential entropy and $`\mathbb E e^{2|R|}\lt\infty`$, the [entropy law](09-noise-entropy.md) gives
 
 ```math
-Q_\sigma(E)=\log_2\!\ln E+O_\sigma(1),
-\qquad \sigma>0\text{ fixed}.
+Q_R(E)=\log_2\!\ln E+1-h_2(R)+o(1).
 ```
 
-The photon budget needed for rate $`R`$ consequently grows as $`\exp(\Theta_\sigma(2^R))`$ at large $`R`$. This is an asymptotic resource relation. The constants are not an experimental crossover prediction, and the finite-energy bounds are not an exact capacity formula.
+This constant matters for the required photon budget. If $`E_*(q)`$ is the infimum budget supporting capacity at least $`q`$ qubits per use, then
 
-When the noise width can decrease as energy grows, the [joint estimate](08-weak-noise-crossover.md) uses the product $`E\sigma`$. A product at most one keeps the capacity within a constant of $`\log_2 E`$. Above one, the capacity grows as $`\log_2(1/\sigma)+\log_2[1+\ln(E\sigma)]`$ up to a constant independent of both parameters.
+```math
+\ln E_*(q)=(1+o(1))\,2^{q+h_2(R)-1}.
+```
+
+Indeed, bracket the capacity by the expansion with either sign of a fixed small error, invert both bounds by monotonicity, then send that error to zero. At equal variance, a uniform drive thus needs asymptotically $`\sqrt{12/(2\pi e)}`$ times the **logarithm** of the Gaussian photon budget at the same rate. This comparison concerns large rates. The finite-energy curves remain bounds.
+
+For Gaussian noise with decreasing width, the [joint estimate](08-weak-noise-crossover.md) uses the product $`E\sigma`$. A product at most one keeps the capacity within a constant of $`\log_2 E`$. Above one, the capacity grows as $`\log_2(1/\sigma)+\log_2[1+\ln(E\sigma)]`$ up to a constant independent of both parameters.
 
 ## A scale coordinate changes the energy geometry
 
@@ -17,17 +22,17 @@ In ordinary position, squeezing multiplies the coordinate by a random factor. In
 
 That Hamiltonian contains the weights $`e^{2y}`$ and $`e^{-2y}`$. A log-position interval of length $`L`$ therefore costs energy exponential in $`L`$. Keeping the squeezing-generator bandwidth fixed allows a subspace of dimension proportional to $`L`$ and bounds the entropy lost to the environment. Its coherent information grows as $`\log_2L`$, which becomes $`\log_2\ln E`$.
 
-The converse makes the same restriction independent of this construction. The environment learns the squeezing-generator value to a fixed resolution. Information placed in widely separated generator bins is also available to that environment. The receiver's entropy in excess of the bin entropy is bounded by the harmonic heat-trace mass within one bin. That mass grows only as $`\ln E`$, producing the upper double logarithm.
+The finite Gaussian converse makes the same restriction independent of this construction. The environment learns the squeezing-generator value to a fixed resolution. Information placed in widely separated generator bins is also available to that environment. The receiver's entropy in excess of the bin entropy is bounded by the harmonic heat-trace mass within one bin. That mass grows only as $`\ln E`$, producing the upper double logarithm.
 
 ## An exact qubit is compatible with slow capacity growth
 
 The sign of position and parity generate an inherited logical qubit whose operators commute with same-axis squeezing. A finite-energy instance uses one mean input photon. It remains protected at every fixed noise strength in the ideal model.
 
-This qubit explains why strong squeezing noise need not destroy all quantum information. It does not determine how much more can be transmitted as energy increases. The capacity theorem concerns that growing rate and requires both an all-code converse and increasing-dimensional input subspaces.
+This qubit explains why strong squeezing noise need not destroy all quantum information. It does not determine how much more can be transmitted as energy increases. The finite Gaussian bounds compare increasing-dimensional input subspaces with a converse for all codes. The sharp entropy law uses a modulated packet to retain the constant as well.
 
 ## What the Gaussian-input comparison means
 
-The [Gaussian-input result](05-gaussian-inputs.md) bounds coherent information per use uniformly in energy when the joint physical input state is Gaussian, including correlated Gaussian states across uses. The unrestricted lower construction uses non-Gaussian states and eventually exceeds this bounded benchmark.
+For Gaussian draws the [Gaussian-input result](05-gaussian-inputs.md) bounds coherent information per use uniformly in energy when the joint physical input state is Gaussian, including correlated Gaussian states across uses. The unrestricted lower construction uses non-Gaussian states and eventually exceeds this bounded benchmark.
 
 Across the joint regime the [sharp benchmark](08-weak-noise-crossover.md#gaussian-physical-inputs-and-charged-resources) grows as $`\log_2\min\{E,1/\sigma\}`$ within a constant. The separation grows without bound along joint limits for which $`E\sigma`$ tends to infinity.
 
@@ -39,4 +44,4 @@ Smooth number-rotation noise has a bounded unlimited-energy capacity in the ordi
 
 The distinction also limits transfer to real devices. The squeezing axis is fixed and known, the stochastic parameter is not observed, and each use has an independent realization. No channel output is lost. Additional noise can change the protected subsystem and the capacity. The result is a benchmark for this specified noise mechanism, rather than a general claim about noisy parametric amplifiers.
 
-The drive's mean energy injection is linear in input energy at fixed variance. Including that injection preserves the leading asymptotic law. Preparation complexity, recovery work, propagation time, loss tolerance, and finite-block performance have not been priced by a practical implementation study.
+For centered Gaussian noise the drive's mean energy injection is linear in input energy at fixed variance. Including that injection preserves the leading asymptotic law. Preparation complexity, recovery work, propagation time, loss tolerance, and finite-block performance have not been priced by a practical implementation study.
