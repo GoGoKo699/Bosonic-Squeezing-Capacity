@@ -122,8 +122,8 @@ Phase I contains twelve background milestones. Phase II contains eighteen narrat
 
 - **ID / phase:** M13 · Phase II.
 - **Central question:** Exactly what communication task does the squeezing-capacity theorem answer?
-- **Understanding target:** State the known fixed axis, independent unobserved Gaussian squeeze draws, fixed positive variance, lossless channel, absence of control inside a use, and arbitrary encoding/collective decoding under block-averaged input energy.
-- **Dependencies / story role:** Uses M12; establishes the quantifiers and resources that every subsequent claim retains.
+- **Understanding target:** State the fixed axis, independent hidden draws, lossless channel, absence of control inside a use and unrestricted coding under block mean energy. Identify the Gaussian assumptions of the crossover and the [fixed-shape moment condition](../science/09-noise-entropy.md#law-and-operational-meaning) for the offset.
+- **Dependencies / story role:** Uses M12 to distinguish shared resources from assumptions specific to each bound.
 - **Conceptual connection:** Correlated noise, a revealed squeeze record, intermediate cancellation and additional loss define different channels.
 - **Source pointers:** [Model and operational capacity](../science/01-model.md); Holevo Chapters 6, 10–11 through the [anchor bridge](anchor-and-bridge.md).
 
@@ -253,29 +253,29 @@ Phase I contains twelve background milestones. Phase II contains eighteen narrat
 - **Conceptual connection:** A restriction on physical input-state Gaussianity is not an impossibility theorem for every circuit containing Gaussian components, mixtures or non-Gaussian logical data.
 - **Source pointers:** [Applying the Gaussian bound](../science/05-gaussian-inputs.md#applying-the-bound-to-physical-gaussian-states); [matching thermal-input bound](../science/08-weak-noise-crossover.md#gaussian-physical-inputs-and-charged-resources); [anchor bridge](anchor-and-bridge.md).
 
-### M28 — Translate rate into charged physical resources
+### M28 — Translate the Gaussian crossover into photon cost
 
 - **ID / phase:** M28 · Phase II.
-- **Central question:** What energy must be increased to transmit more qubits, and which implementation costs remain outside the theorem?
-- **Understanding target:** Invert the capacity law into a double-exponential photon requirement, keep finite bounds distinct from exact capacity, and calculate the drive's linear-in-input mean energy injection at fixed noise variance.
-- **Dependencies / story role:** Uses M16, M24 and M27; returns the information-theoretic result to its physical resource meaning.
-- **Conceptual connection:** Including mean drive-added oscillator energy preserves the leading law but does not price preparation complexity, recovery work, propagation time or error correction in hardware.
-- **Source pointers:** [Drive energy accounting](../science/01-model.md#energy-supplied-by-the-fluctuating-drive); [physical interpretation](../science/07-interpretation.md); [finite-bound calculations](../verification/capacity_bounds.py); [anchor bridge](anchor-and-bridge.md).
+- **Central question:** How do the required photons change when squeezing noise weakens?
+- **Understanding target:** Balance the quadratures with a shifted interval, resolve bins of width $`1/\sigma`$ and compare the thermal-input benchmark across $`E\sigma=1`$. Invert the fixed-width estimate and calculate the drive's mean energy injection.
+- **Dependencies / story role:** Uses M16, M24 and M27 to connect the rate and physical resources.
+- **Conceptual connection:** A bounded uncertainty in qubits leaves a multiplicative uncertainty in the logarithm of the required photon budget.
+- **Source pointers:** [Joint crossover](../science/08-weak-noise-crossover.md), [drive energy](../science/01-model.md#energy-supplied-by-the-fluctuating-drive), [interpretation](../science/07-interpretation.md).
 
-### M29 — Locate the actual scientific addition
+### M29 — Compare the whole environment with a thermal reference
 
 - **ID / phase:** M29 · Phase II.
-- **Central question:** Which conclusion remains after the nearest coordinate, subsystem, dephasing and classical fading results are credited?
-- **Understanding target:** Separate the inherited random-squeeze/log-coordinate mechanism and QSP qubit from the new matched physical-energy law; compare compact phase noise, Weyl displacements and classical double-logarithmic fading under their actual tasks.
-- **Dependencies / story role:** Uses M15, M24 and M28; consolidates attribution and the conditions under which comparisons are meaningful.
-- **Conceptual connection:** Neither noise dimension alone nor a familiar change of coordinates determines capacity independently of the generator and charged energy observable.
-- **Source pointers:** [Related-work account](../science/06-related-work.md); [primary bibliography](../references/README.md); [relation to other oscillator noise](../science/07-interpretation.md#relation-to-other-oscillator-noise); [anchor bridge](anchor-and-bridge.md).
+- **Central question:** How can one see the noise shape after the spectral bins have discarded it?
+- **Understanding target:** Reconstruct the complement from the output, bound the weighted Mehler kernel by Schur's test and justify taking logs in form order even for an unbounded density.
+- **Dependencies / story role:** Uses M05, M21–M23 and M28 to bound the offset for every allowed block input.
+- **Conceptual connection:** Compare this thermal reference with Fock dephasing and Weyl displacement references. Identify why the same-axis protected qubit survives and why pinching in photon number would change this task.
+- **Source pointers:** [Thermal comparison](../science/09-noise-entropy.md#a-thermal-reference-for-the-converse), [related work](../science/06-related-work.md), [Holevo bridge](anchor-and-bridge.md).
 
-### M30 — Synthesize the complete capacity story
+### M30 — Read capacity differences from the draw distribution
 
 - **ID / phase:** M30 · Phase II.
-- **Central question:** How does the capacity change when the photon budget grows while the squeezing width shrinks?
-- **Understanding target:** Shift the log-position interval to balance both quadratures, bound the heat-trace mass in a bin of width $`1/\sigma`$, and use the thermal input to identify the Gaussian benchmark on both sides of $`E\sigma=1`$.
-- **Dependencies / story role:** Combines M18–M24 and M27–M29 into a capacity estimate uniform in both resources. Recover the fixed-width limit while keeping the known axis and the unconditional mean photon budget.
-- **Conceptual connection:** Once $`E\sigma`$ is large, added photons increase the number of noise-resolved log-position modes without increasing the Gaussian log-radius variance. This is the regime in which the Gaussian physical-input gap can grow.
-- **Source pointers:** [Joint crossover](../science/08-weak-noise-crossover.md); [fixed-width result and model](../science/01-model.md); [interpretation](../science/07-interpretation.md); [anchor bridge](anchor-and-bridge.md).
+- **Central question:** Which input recovers the full offset, and what do equally noisy Gaussian and uniform drives cost?
+- **Understanding target:** Price the modulated packet, reconstruct both reductions on the draw and frequencies, cancel the modulation entropy, and justify removing the smoothing before flattening the window.
+- **Dependencies / story role:** Combines M12, M14–M19 and M28–M29 to match the upper bound for finite differential entropy and explain divergent excess for singular draws.
+- **Conceptual connection:** Compute the Gaussian penalty at fixed variance and translate it into a ratio of log photon budgets. Separate this distribution comparison from the Gaussian physical-input restriction in M27.
+- **Source pointers:** [Lower bound](../science/09-noise-entropy.md#a-modulated-packet-for-the-lower-bound), [physical meaning](../science/07-interpretation.md), [finite checks](../verification/README.md), [Holevo bridge](anchor-and-bridge.md).

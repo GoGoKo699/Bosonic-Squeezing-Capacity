@@ -2,7 +2,7 @@
 
 [Scientific overview](README.md) · [Bibliography](../references/README.md)
 
-The contribution is the matched quantum communication law for a fixed-axis random squeezing channel under the **physical oscillator energy constraint**:
+The **physical oscillator energy constraint** governs all the results. The finite Gaussian bounds give the fixed-width law
 
 ```math
 Q_\sigma(E)=\log_2\!\ln E+O_\sigma(1),
@@ -13,6 +13,8 @@ Q_\sigma(E)=\log_2\!\ln E+O_\sigma(1),
 The upper bound allows arbitrary correlated inputs across channel uses and collective decoding. The lower bound uses finite-energy, non-Gaussian subspaces and the established coherent-information coding theorem. The noise model, logarithmic-coordinate reduction, general entropy inequalities and sign/parity logical subsystem have antecedents. Their relationship to the capacity theorem is set out below; the bibliography gives the primary sources and stable source versions.
 
 The [joint crossover](08-weak-noise-crossover.md) adds a uniform additive-constant estimate as $`\sigma`$ decreases and $`E`$ increases. Its two changes to the fixed-width proof are the offset of the log-position interval to balance physical quadratures and retention of the spectral-bin bandwidth in the harmonic heat-trace estimate. A thermal input matches the scale of the correlated Gaussian physical-input benchmark in that joint regime.
+
+The [noise entropy theorem](09-noise-entropy.md) determines the full additive offset for a fixed draw distribution rescaled within the stated exponential moment condition, when $`E\sigma\to\infty`$. It compares drives of equal variance and separates finite differential entropy from divergent excess. The two key steps are an operator bound on the thermal reference after passing it through the complement and a modulated log-position packet that discloses just enough spectral entropy to match that bound.
 
 ## Random squeezing and logarithmic coordinates
 
@@ -30,7 +32,9 @@ The sign factor in the logarithmic representation is this same qubit, with a pos
 
 Arqand, Memarzadeh and Mancini [AMM20] analyze number-generated Gaussian phase dephasing and derive a single-letter quantum-capacity optimization, with a finite high-energy limit. Lami and Wilde [LW23] subsequently determine the unconstrained quantum, private and corresponding two-way assisted capacities for arbitrary bosonic phase-dephasing laws: their expression is the relative entropy of the phase distribution to the uniform law.
 
-The difference is operational, rather than a replacement of one distribution by another. Number rotations form a compact group, and the number generator has a discrete spectrum. The squeeze generator has a continuous spectrum with multiplicity two, and its relation to oscillator energy is different. A smooth, fixed phase-noise law can therefore give a finite capacity ceiling, while the squeeze channel considered here has an unbounded, double-logarithmic energy dependence. Generalized dephasing and the coherent-information framework are shared ingredients; the cited phase-channel formulas do not imply the squeeze-energy law.
+Arqand and Smith [AS26, Sections 2–3] compare the energy-constrained channel with complete dephasing in the joint Fock basis. Their equality of unassisted and assisted rates uses the preservation of each Fock projector. Squeezing already changes the vacuum, and its generator has no normalizable eigenbasis to pinch onto. Here the comparison state comes from feeding a harmonic Gibbs state to the complement. The sharp law concerns unassisted communication.
+
+Number rotations form a compact group, and the number generator has a discrete spectrum. The squeeze generator has a continuous spectrum with multiplicity two, and its relation to oscillator energy is different. A smooth, fixed phase-noise law can therefore give a finite capacity ceiling, while the squeeze channel considered here has an unbounded, double-logarithmic energy dependence. Generalized dephasing and the coherent-information framework are shared ingredients; the cited phase-channel formulas do not imply the squeeze-energy law.
 
 ## Why Gaussian canonical equivalence does not settle the result
 
@@ -54,9 +58,9 @@ The present channel acts on quantum amplitudes by a reversible phase-space dilat
 
 ## Entropy and coding ingredients
 
-The main converse uses Gibbs variational bounds, relative-entropy data processing, the oscillator Mehler kernel and the maximum-entropy property of a thermal oscillator. These are established tools. The problem-specific steps are the environment's fixed-resolution generator measurement, the harmonic heat-trace mass in each generator bin, and the matching finite-energy construction. Frank and Lieb's state-dependent Fourier entropic uncertainty relation [FL12, Theorem 2.1 and its Fourier-convention remark] supplies a related alternative entropy route; it is not required by the spectral-bin proof given here.
+The main converse uses Gibbs variational bounds, relative-entropy data processing, the oscillator Mehler kernel and the maximum-entropy property of a thermal oscillator. These are established tools. The problem-specific steps are the environment's fixed-resolution generator measurement, the harmonic heat-trace mass in each generator bin, and the matching finite-energy construction. Frank and Lieb's state-dependent Fourier entropic uncertainty relation [FL12, Theorem 2.1 and its Fourier-convention remark] bounds the first auxiliary entropy in the [modulated packet proof](09-noise-entropy.md#entropy-disclosed-to-the-environment). Its $`\ln(2\pi)`$ term cancels the Plancherel factor from the input entropy bound. The spectral-bin proof works independently of that inequality.
 
-Wilde and Qi [WQ18] supply the energy-constrained coding theorem. Their Definition 3, Condition 1 and Theorem 5 identify the Gibbs and finite-output-entropy assumptions under which regularized coherent information equals the average-energy entanglement-transmission capacity. The oscillator has a finite partition function at every positive inverse temperature. For the present centered Gaussian squeeze law, the output harmonic energy is the input harmonic energy multiplied by a finite factor depending only on the noise width, ensuring a finite output-entropy bound at every finite input budget. This verifies the relevant coding hypotheses; it is not a new coding theorem or a finite-block implementation claim.
+Wilde and Qi [WQ18] supply the energy-constrained coding theorem. Their Definition 3, Condition 1 and Theorem 5 identify the Gibbs and finite-output-entropy assumptions under which regularized coherent information equals the average-energy entanglement-transmission capacity. The oscillator has a finite partition function at every positive inverse temperature. For the present centered Gaussian squeeze law, the output harmonic energy is the input harmonic energy multiplied by a finite factor depending only on the noise width, ensuring a finite output-entropy bound at every finite input budget. For the general law the two exponential moments bound the two quadrature energies separately, which gives the same coding hypotheses.
 
 ## The Gaussian-input comparison
 
@@ -77,4 +81,4 @@ These accounts share an interest in how physical energy resolves noise. Their th
 
 ## Scope of the conclusion
 
-The model keeps the squeeze axis known and fixed, draws the noise independently for each use and charges unconditional mean input photons. The original high-energy law fixes a positive noise width. The joint estimate extends the capacity analysis toward zero width in the same fixed-axis model. Photon loss, displacement noise, axis jitter and a revealed noise record would change the channel. The estimates bound the asymptotic coding rate within additive constants; efficient encoders and finite-block performance remain separate questions.
+The model keeps the squeeze axis known and fixed, draws the noise independently for each use and charges unconditional mean input photons. The sharp offset holds for a fixed noise shape and $`E\sigma\to\infty`$. The Gaussian crossover bounds cover the remaining products to bounded additive error. Photon loss, axis jitter and a revealed noise record would change the channel. Efficient encoders and finite-block performance remain separate questions.

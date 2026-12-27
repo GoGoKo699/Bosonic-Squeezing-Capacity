@@ -1,0 +1,62 @@
+{
+  "environment_nats": {
+    "gram": 2.5722411535120804,
+    "covariance": 2.572241153512053,
+    "first_register": 2.5722172143566926,
+    "with_smoothing": 2.5740120419481247,
+    "without_smoothing": 2.5686159179138452,
+    "coherent_information": 3.3998055549543498,
+    "lower_bound": 3.3871396945155308
+  },
+  "schur_envelope": [
+    {
+      "d": 5,
+      "integral": 16.214610861391492,
+      "upper": 19.356200933611678,
+      "leading_term": 10
+    },
+    {
+      "d": 10,
+      "integral": 28.294049640130158,
+      "upper": 31.43564229369285,
+      "leading_term": 20
+    },
+    {
+      "d": 25,
+      "integral": 61.04292183572449,
+      "upper": 64.18451448931428,
+      "leading_term": 50
+    },
+    {
+      "d": 50,
+      "integral": 113.12236337740433,
+      "upper": 116.26395603099412,
+      "leading_term": 100
+    }
+  ],
+  "harmonic_energy": [
+    {
+      "d": 32,
+      "sigma": 1.0,
+      "shifted_fraction": 1.4664375365611459e-09,
+      "upper_fraction": 3.052199186931878e-05,
+      "unshifted_fraction": 2.3495735644624133e-08
+    },
+    {
+      "d": 32,
+      "sigma": 0.01,
+      "shifted_fraction": 1.4658231246157576e-09,
+      "upper_fraction": 3.051757856637438e-05,
+      "unshifted_fraction": 2.3453173267358084e-06
+    },
+    {
+      "d": 32,
+      "sigma": 1e-18,
+      "shifted_fraction": 1.4658230631684175e-09,
+      "upper_fraction": 3.0517578124999953e-05,
+      "unshifted_fraction": 23453169010.69469
+    }
+  ],
+  "uniform_gain_bits": 0.25461433482006296,
+  "status": "passed"
+}

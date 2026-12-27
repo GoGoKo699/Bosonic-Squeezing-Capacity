@@ -8,7 +8,7 @@ The book supplies the language of states, channels, entropy, quantum transmissio
 
 ## The physical question
 
-An oscillator passes through a parametric drive with a fixed known squeezing axis. On each use the amount of squeezing is a fresh, unobserved Gaussian random variable. More input photons allow more complicated wavefunctions, but how much additional quantum information survives this particular noise?
+An oscillator passes through a parametric drive with a fixed known squeezing axis. Each squeeze is a fresh unobserved draw. Begin with a Gaussian distribution, then ask how changing the shape at fixed variance affects the rate. More input photons allow more complicated wavefunctions, but how much additional quantum information survives this particular noise?
 
 Squeezing multiplies position by a positive scale factor. In the coordinate $`y=\ln|x|`$, multiplication becomes translation: the noise shifts the wavefunction along a logarithmic axis. The coherent label of the positive or negative half-line remains a qubit. This sign/parity subsystem is inherited from earlier work; it supplies a useful foothold rather than the growing capacity rate.
 
@@ -53,7 +53,8 @@ The table fixes the project's conventions. The same letters can have other uses 
 | $`H=\hat n+\tfrac12`$ | Physical harmonic energy in oscillator units; $`\hat n`$ is the charged photon number. |
 | $`E`$ | Allowed mean input photons per use, averaged across a complete block. It is not the environment register. |
 | $`G=(QP+PQ)/2`$ | Squeezing generator. It differs from the charged Hamiltonian $`H`$. |
-| $`r,\sigma`$ | Realized squeezing amount and its fixed standard deviation. The realized $`r`$ is unobserved. |
+| $`r,\sigma`$ | The unobserved squeeze and its scale. In the Gaussian crossover, $`\sigma`$ is its standard deviation. |
+| $`Z,d,b`$ in the offset proof | The fixed noise variable, $`d=\ln(E\sigma)`$ and modulation width $`b=d/\sigma`$. Here $`d`$ is real and $`K`$ denotes a Gaussian modulation of width $`b`$. |
 | $`y,P_y`$ | Logarithmic position and $`P_y=-i\partial_y`$; under the unitary change of coordinates, $`G`$ becomes $`P_y`$. Physical $`P`$ does not become $`P_y`$. |
 | $`L,d`$ | Log-box length and number of radial sine modes. Including both signs gives dimension $`2d`$. |
 | $`K`$ in achievability | A positive bound on $`\langle G^2\rangle^{1/2}`$ for the chosen subspace. It is not a hard spectral cutoff. |
@@ -99,12 +100,20 @@ This bound stays finite as input energy increases, while the explicit non-Gaussi
 
 For the [joint comparison](../science/08-weak-noise-crossover.md#gaussian-physical-inputs-and-charged-resources), compare this bound with the entropy bound $`g_2(E)`$. A thermal Gaussian input of mean photon number $`\min\{E,1/\sigma\}`$ matches the smaller order while giving the environment a bounded mean photon number.
 
+### 5. Recover the constant left by the bounds.
+
+Return to Chapters 6 and 7. Apply the **same** channel to the receiver state and a thermal reference. Which channel? The squeezes leave the generator law unchanged, so the [complement](../science/09-noise-entropy.md#coding-and-the-environment) can reconstruct the environment from the receiver. Data processing then puts both entropies in a single comparison. Track how the weighted Mehler kernel produces $`2d`$ to leading order.
+
+For the reverse inequality, read [the packet construction](../science/09-noise-entropy.md#a-modulated-packet-for-the-lower-bound) alongside Chapters 3 and 5. Write out both reductions of the pure state on the draw and the two frequencies. This converts an environment with possibly singular draw law into a pair of systems with ordinary Fourier coordinates. [Frank–Lieb](../references/README.md#frank-lieb-2012) supplies the entropy inequality. Verify that its Gaussian smoothing variance is $`1/(4b^2)`$, then cancel the modulation entropy before taking any limit.
+
+As a check, a uniform draw of unit variance has differential entropy $`\tfrac12\log_2 12`$. Subtract this from the standard normal entropy to recover the [capacity gain and photon implication](../science/07-interpretation.md).
+
 The [30 project milestones](milestones.md) develop this connected route. Their statements are project-specific; the anchor provides the common mathematical vocabulary.
 
 ## Scope of the conclusion
 
 The fixed-width expansion holds a positive $`\sigma`$ fixed before increasing $`E`$. The [joint estimate](../science/08-weak-noise-crossover.md) gives a uniform additive error even when the noise tends to zero with $`E`$, for $`E\ge2`$ and $`0\lt\sigma\le1`$.
 
-The channel retains the full oscillator output. Its stochastic drive can supply oscillator energy according to $`E_{\rm out}+\tfrac12=e^{2\sigma^2}(E_{\rm in}+\tfrac12)`$. Counting that mean injection preserves the leading law at fixed noise strength and the joint estimate within an absolute additive constant above a fixed total budget. Preparation work, recovery work and circuit complexity are separate resources.
+The channel retains the full oscillator output. For centered Gaussian draws its stochastic drive can supply oscillator energy according to $`E_{\rm out}+\tfrac12=e^{2\sigma^2}(E_{\rm in}+\tfrac12)`$. Counting that mean injection preserves the leading law at fixed noise strength and the joint estimate within an absolute additive constant above a fixed total budget. Preparation work, recovery work and circuit complexity are separate resources.
 
 The exact sign/parity qubit, the arbitrary-code converse, and the Gaussian-input benchmark address different questions. Together they show what survives, how much rate can grow, and why physical Gaussian inputs cannot produce that growth in coherent information. They establish neither an efficient device implementation nor robustness to loss, uncertain squeezing axes, or additional noncommuting noise. The [interpretation](../science/07-interpretation.md) and [related-work account](../science/06-related-work.md) keep these boundaries and inherited ingredients explicit.

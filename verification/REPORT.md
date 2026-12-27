@@ -1,5 +1,13 @@
 # Scientific verification
 
+## Noise entropy and the high-energy offset
+
+The [offset checks](noise_entropy.py) compare two ways of calculating the complementary entropy. With log-position variance 144, modulation standard deviation 6 and squeeze width 0.8, the spectral variance is $`v=6^2+1/(4\cdot144)`$. The environmental Gaussian has symplectic eigenvalue $`\sqrt{1/4+0.8^2v}`$. Its entropy is 2.572241153512 nats. Diagonalizing the integral kernel with 480 quadrature nodes gives the same value to twelve decimal places. The first auxiliary entropy is 2.572217 nats. Omitting the Fourier smoothing term gives a false upper bound of 2.568616, while the full expression gives 2.574012.
+
+At $`d=\ln(E\sigma)=10`$ the weighted Schur envelope integrates to 28.29405 at the origin. This lies below 31.43565 and exceeds the leading term 20. Direct quadrature and a hyperbolic substitution agree for all four sampled values of $`d`$. At $`d=32`$ and $`\sigma=10^{-18}`$ the shifted packet uses less than two billionths of the available harmonic energy. Centering the same packet at zero instead costs more than ten billion times the budget.
+
+The [saved output](results/noise_entropy.json) records the finite tests and the predicted uniform-noise gain of about 0.255 qubits per use. The [proof](../science/09-noise-entropy.md) handles arbitrary codes and the limiting entropy of singular draws.
+
 ## Joint energy and noise revision
 
 The [joint proof](../science/08-weak-noise-crossover.md) provides a uniform additive-constant rate estimate for fixed-axis squeezing and a matched Gaussian physical-input benchmark. The full local suite passed on December 4, 2026, including the source, heat-trace, log-box, Gaussian variance and fixed-width figure checks. The figure was regenerated in a temporary directory for the check.

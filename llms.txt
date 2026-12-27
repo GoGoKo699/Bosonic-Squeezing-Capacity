@@ -1,6 +1,6 @@
 # Bosonic Squeezing Capacity
 
-The central task is ordinary unassisted quantum communication through iid, unobserved, known-axis Gaussian random squeezing, with an unconditional average input-photon constraint. For every fixed positive noise width, matching bounds establish Q_sigma(E)=log_2 ln E+O_sigma(1). Uniformly for E>=2 and 0<sigma<=1, the joint law is Q_sigma(E)=log_2[min(E,1/sigma)(1+max(0,ln(E sigma)))]+O(1).
+Ordinary unassisted quantum communication through independent, unobserved, fixed-axis squeezes R = sigma Z, with unconditional mean input photons E. For a fixed law of Z with finite E[exp(2 sigma_0 |Z|)], 0 < sigma <= sigma_0 and E sigma tending to infinity, Q_{sigma Z}(E) minus log_2[ln(E sigma)/sigma] tends to 1 minus differential entropy in bits. The difference diverges to +infinity for singular components or infinite Gaussian relative entropy. No rate of that divergence is claimed. For Gaussian draws the uniform crossover estimate also covers bounded products.
 
 ## Authoritative routes
 
@@ -13,6 +13,7 @@ The central task is ordinary unassisted quantum communication through iid, unobs
 - Exact closest-work distinctions and inherited ingredients: science/06-related-work.md.
 - Physical interpretation and scope: science/07-interpretation.md.
 - Joint energy and noise law, offset log-position code, variable-width bins, and matched Gaussian benchmark: science/08-weak-noise-crossover.md.
+- Sharp noise entropy law, weighted thermal kernel, modulated packets and singular measures: science/09-noise-entropy.md. Its proof uses nats and its theorem uses bits.
 - Primary bibliography and pinned public comparison accounts: references/README.md.
 - Numerical and structural checks: verification/README.md and verification/REPORT.md.
 - Selected Holevo 2019 anchor, notation and source-to-project bridge: learning/anchor-and-bridge.md.
@@ -20,13 +21,13 @@ The central task is ordinary unassisted quantum communication through iid, unobs
 
 ## Distinctions to preserve
 
-- The joint result bridges the log_2 E identity-channel scale and the double-logarithmic fixed-width law near E sigma=1. The exact fixed known squeezing axis is common to both.
+- The Gaussian crossover bridges the log_2 E identity-channel scale and the double-logarithmic fixed-width law near E sigma=1. The exact fixed known squeezing axis is common to both.
 - The budget is mean input photon number across the full block, not a photon cutoff or a uniform per-mode maximum.
 - The converse allows arbitrary encoders, input correlations, and collective decoding. It does not rely on Gaussian optimality.
 - Squeezing is translation only after a non-Gaussian logarithmic-coordinate transformation; the physical photon Hamiltonian then has exponential weights.
 - The sign factor is a coherent qubit, not a classical flag. Its construction and logical observables are inherited.
-- The lower construction has bounded generator bandwidth and energy bounded on the whole finite-dimensional input subspace.
+- For the finite bounds, generator second moment and energy are bounded over the whole subspace. The offset proof uses increasing modulation width and controls the mean photon cost of the resulting mixture.
 - The Gaussian-input bound concerns coherent-information optimization over physical Gaussian input states, including correlated blocks. It is not an unrestricted Gaussian-hardware no-go theorem.
-- The noise model and logarithmic reduction are credited to prior work. The new contribution is the energy-capacity law and Gaussian-input comparison.
+- The noise model and logarithmic reduction are credited to prior work. Distinguish the general entropy offset from the Gaussian crossover and Gaussian physical-input comparison.
 - The plotted curves are proven bounds with conservative constants, not an exact numerical capacity or a practical crossover study.
 - Fixed-axis squeeze noise contains no photon loss or additional phase/displacement noise. No robustness, efficient encoder, or receiver-work theorem is supplied.

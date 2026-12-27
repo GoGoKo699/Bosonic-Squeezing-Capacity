@@ -36,6 +36,12 @@ This number-dephasing model has a single-letter optimization and finite high-ene
 
 The exact unconstrained capacity formula concerns random number rotations and the relative entropy of their phase law to uniform. It does not use the continuous dilation generator with a harmonic photon constraint.
 
+<a id="arqand-smith-2026"></a>
+
+**[AS26]** Amir Arqand and Graeme Smith, “No advantage from classical assistance for energy-constrained bosonic dephasing channels,” [arXiv:2610.13854v2](https://arxiv.org/abs/2610.13854v2) (2026).
+
+[Sections 2–3](https://arxiv.org/html/2610.13854v2) use joint Fock dephasing and preservation of the occupation law. The continuous squeezing generator and its physical energy require a different reference.
+
 <a id="holevo-2007"></a>
 
 **[H07]** A. S. Holevo, “Single-Mode Quantum Gaussian Channels: Structure and Quantum Capacity,” *Problems of Information Transmission* **43**, 1–11 (2007). [Published article](https://doi.org/10.1134/S0032946007010012) · [arXiv:quant-ph/0607051v2](https://arxiv.org/abs/quant-ph/0607051v2), titled “One-mode quantum Gaussian channels” (2006).
@@ -54,7 +60,7 @@ The classical double-logarithmic fading law and logarithmic-amplitude geometry a
 
 **[FL12]** Rupert L. Frank and Elliott H. Lieb, “Entropy and the Uncertainty Principle,” *Annales Henri Poincaré* **13**, 1711–1717 (2012). [Published article](https://doi.org/10.1007/s00023-012-0175-y) · [arXiv:1109.1209v1](https://arxiv.org/abs/1109.1209v1) (2011).
 
-Theorem 2.1, including the subsequent Fourier-convention remark, gives a related logarithmic-coordinate entropy route. The main converse here instead uses spectral-bin Gibbs data processing and the Mehler trace.
+Theorem 2.1 and remark 6 supply the entropy bound with angular-frequency normalization used in the [sharp lower bound](../science/09-noise-entropy.md#entropy-disclosed-to-the-environment).
 
 <a id="wilde-qi-2018"></a>
 
@@ -78,7 +84,7 @@ These repository links are pinned to source revisions so that the scientific com
 
 | Account and inspected revision | Scientific source used | Relationship |
 | --- | --- | --- |
-| [Bosonic Phase Noise Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/tree/2080352d5c356b3a87d8cc8780b787bc3ca0fc5f) | [Capacity theorem](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/2080352d5c356b3a87d8cc8780b787bc3ca0fc5f/science/03-capacity.md) | Compact number-phase noise, finite-resolution phase entropy and full mean-energy-tail control. |
-| [Bosonic Noise Dimension](https://github.com/GoGoKo699/Bosonic-Noise-Dimension/tree/faf9869b24b32a1cce69a771c49b996d6dcf5d58) | [Converse](https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/faf9869b24b32a1cce69a771c49b996d6dcf5d58/science/03-converse.md) · [Related work](https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/faf9869b24b32a1cce69a771c49b996d6dcf5d58/science/06-related-work.md) | Weyl-displacement noise, arbitrary-code converses and a different energy-dependent resolution. |
+| [Bosonic Phase Noise Capacity](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/tree/646988a752a165261443b94c44f4dfcd4b5e9321) | [Capacity theorem](https://github.com/GoGoKo699/Bosonic-Phase-Noise-Capacity/blob/646988a752a165261443b94c44f4dfcd4b5e9321/science/03-capacity.md) | Compact number-phase noise, finite-resolution phase entropy and full mean-energy-tail control. |
+| [Bosonic Noise Dimension](https://github.com/GoGoKo699/Bosonic-Noise-Dimension/tree/b25feb88bdccf988b1980cf5754ef12ce53de29a) | [Converse](https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/science/03-converse.md) · [Related work](https://github.com/GoGoKo699/Bosonic-Noise-Dimension/blob/b25feb88bdccf988b1980cf5754ef12ce53de29a/science/06-related-work.md) | Weyl-displacement noise, arbitrary-code converses and a different energy-dependent resolution. |
 
 The distinctions between these models, the inherited ingredients and the capacity contribution are explained in the [related-work account](../science/06-related-work.md).
