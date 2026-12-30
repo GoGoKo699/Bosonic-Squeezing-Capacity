@@ -10,7 +10,7 @@ Q_{\sigma Z}(E) - \log_2\!\frac{\ln(E\sigma)}{\sigma}
 \longrightarrow 1-h_2(Z).}
 ```
 
-Here $`h_2`$ is differential entropy in bits. The offset diverges to positive infinity for any singular component or infinite relative entropy to a standard Gaussian. This case gives no speed of divergence.
+Here $`h_2`$ is differential entropy in bits. The offset diverges to positive infinity for any singular component or infinite relative entropy to a standard Gaussian. This general offset theorem leaves the speed of divergence open. The [regular singular case](science/10-regular-noise.md) below has a definite growth law.
 
 For **standard Gaussian** $`Z`$, the offset is $`1-\tfrac12\log_2(2\pi e)`$. The capacity grows doubly logarithmically in energy at each fixed positive width. The [Gaussian crossover](science/08-weak-noise-crossover.md) also covers the transition near $`E\sigma=1`$. For $`E\ge2`$ and $`0\lt\sigma\le1`$,
 
@@ -41,6 +41,10 @@ The [related-work comparison](science/06-related-work.md) credits the protected 
 ![Proven upper and lower bounds for squeezing-noise capacity, with a bounded Gaussian-input coherent-information benchmark.](figures/capacity_bounds.svg)
 
 The figure evaluates Gaussian-noise bounds at $`\sigma=1`$. Its shaded region brackets the capacity; neither curve is an exact finite-energy capacity evaluation. The constants and sampled bandwidth choices are not optimized, so the horizontal scale is not a practical crossover prediction. [Data and reproduction](verification/README.md).
+
+## How much capacity survives a fractal distribution of squeezes?
+
+For a regular distribution of dimension $`\alpha\lt1`$ and fixed nonzero scale, capacity grows as $`(1-\alpha)\log_2 E+O(1)`$. The argument also covers noise shrinking with input energy. [Proof and example](science/10-regular-noise.md)
 
 ## Read the argument
 
