@@ -1,6 +1,6 @@
 # Bosonic Squeezing Capacity
 
-Ordinary unassisted quantum communication through independent, unobserved, fixed-axis squeezes R = sigma Z, with unconditional mean input photons E. For a fixed law of Z with finite E[exp(2 sigma_0 |Z|)], 0 < sigma <= sigma_0 and E sigma tending to infinity, Q_{sigma Z}(E) minus log_2[ln(E sigma)/sigma] tends to 1 minus differential entropy in bits. The difference diverges to +infinity for singular components or infinite Gaussian relative entropy. No rate of that divergence is claimed. For Gaussian draws the uniform crossover estimate also covers bounded products.
+Ordinary unassisted quantum communication through independent, unobserved, fixed-axis squeezes R = sigma Z, with unconditional mean input photons E. For a fixed law of Z with finite E[exp(2 sigma_0 |Z|)], 0 < sigma <= sigma_0 and E sigma tending to infinity, Q_{sigma Z}(E) minus log_2[ln(E sigma)/sigma] tends to 1 minus differential entropy in bits. The difference diverges to +infinity for singular components or infinite Gaussian relative entropy. The general offset theorem gives no rate of that divergence. The regular singular case has a separate scaling law. For Gaussian draws the uniform crossover estimate also covers bounded products.
 
 ## Authoritative routes
 
@@ -31,3 +31,9 @@ Ordinary unassisted quantum communication through independent, unobserved, fixed
 - The noise model and logarithmic reduction are credited to prior work. Distinguish the general entropy offset from the Gaussian crossover and Gaussian physical-input comparison.
 - The plotted curves are proven bounds with conservative constants, not an exact numerical capacity or a practical crossover study.
 - Fixed-axis squeeze noise contains no photon loss or additional phase/displacement noise. No robustness, efficient encoder, or receiver-work theorem is supplied.
+
+## How much capacity survives a fractal distribution of squeezes?
+
+[Result, assumptions and limitations](science/10-regular-noise.md) · [Worked question](learning/README.md) · [Finite check](verification/check_regular_noise.py)
+
+For a Cantor law, triple the energy. How many more cells can the environment distinguish? Compare the increase in label entropy with the thermal entropy gained by the receiver.
