@@ -34,11 +34,11 @@ Take the bound to be $`C_0`$ at zero denominator. Here $`Z_\beta=1/[2\sinh(\beta
 \|T\|\le C_3(1+E\sigma)^{-\alpha}.
 ```
 
-The small-$`a`$ case follows from trace one. Relative entropy data processing gives $`D(B^m\Vert\gamma_\beta^{\otimes m})\ge D(C^m\Vert T^{\otimes m})`$. The left side is finite and the marginal log expectations are therefore well defined. Expanding, then using $`\ln T\le(\ln\|T\|)I`$ on its support, yields
+The small-$`a`$ case follows from trace one. Relative entropy data processing gives $`D(B^m\Vert\gamma_\beta^{\otimes m})\ge D(C^m\Vert T^{\otimes m})`$. The left side is finite and the marginal log expectations are therefore well defined. Expanding, then using $`\ln T\le(\ln(\Vert T\Vert))I`$ on its support, yields
 
 ```math
 \frac{S(B^m)-S(C^m)}m
-\le\beta M(E+1/2)+\ln Z_\beta+\ln\|T\|
+\le\beta M(E+1/2)+\ln Z_\beta+\ln(\Vert T\Vert)
 \le\ln E-\alpha\ln(1+E\sigma)+O(1).
 ```
 
